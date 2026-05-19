@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Mango Tree – Premium Korean Fashion for Women & Kids | RS Puram, Coimbatore</title>
+<meta name="description" content="Mango Tree – Premium branded fashion clothing for women & kids. Korean fashion, stylish & comfortable. Newborn to 14 Years. RS Puram, Coimbatore. Call 8807107324."/>
+<meta name="keywords" content="Korean fashion Coimbatore, kids clothing RS Puram, women fashion Coimbatore, branded kids clothes, premium fashion Coimbatore, Mango Tree clothing"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --rose:#d4456b;--blush:#f7c5d5;--sage:#4a8c74;--mint:#a8d8c0;
+  --deep:#0f1a16;--dark:#111918;--card:#162019;
+  --gold:#e8c56a;--muted:#9db8af;
+  --grad:linear-gradient(135deg,#d4456b 0%,#4a8c74 100%);
+  --grad2:linear-gradient(135deg,#f7c5d5 0%,#a8d8c0 100%);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:var(--dark);color:#fff;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;
+  justify-content:space-between;padding:10px 5vw;
+  background:rgba(15,26,22,0.95);backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(212,69,107,0.2)}
+.nav-logo img{height:56px;width:auto;object-fit:contain;background:rgba(255,255,255,0.06);
+  border-radius:10px;padding:4px 8px}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:600;
+  letter-spacing:.04em;transition:color .25s}
+.nav-links a:hover{color:var(--rose)}
+.nav-cta{background:var(--grad);color:#fff;border:none;padding:9px 22px;border-radius:50px;
+  font-size:.86rem;font-weight:700;cursor:pointer;text-decoration:none;
+  box-shadow:0 4px 20px rgba(212,69,107,.4);transition:transform .2s,box-shadow .2s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(212,69,107,.6)}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;
+  padding:100px 5vw 60px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 70% at 70% 50%,rgba(74,140,116,.25) 0%,transparent 70%),
+             radial-gradient(ellipse 40% 40% at 20% 30%,rgba(212,69,107,.18) 0%,transparent 60%)}
+.hero::after{content:'';position:absolute;top:-200px;right:-100px;
+  width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(74,140,116,.12) 0%,transparent 70%);
+  pointer-events:none}
+.hero-text{position:relative;z-index:2}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;
+  background:rgba(212,69,107,.12);border:1px solid rgba(212,69,107,.4);
+  color:var(--rose);padding:6px 16px;border-radius:50px;font-size:.76rem;font-weight:800;
+  letter-spacing:.1em;text-transform:uppercase;margin-bottom:22px;
+  animation:fadeUp .7s ease both}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4.5vw,3.8rem);
+  font-weight:900;line-height:1.12;margin-bottom:18px;animation:fadeUp .7s .15s ease both}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{color:var(--muted);font-size:1rem;line-height:1.7;max-width:470px;
+  margin-bottom:32px;animation:fadeUp .7s .28s ease both}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px;animation:fadeUp .7s .4s ease both}
+.btn-primary{background:var(--grad);color:#fff;border:none;padding:13px 30px;border-radius:50px;
+  font-size:.92rem;font-weight:700;cursor:pointer;text-decoration:none;
+  box-shadow:0 6px 22px rgba(212,69,107,.45);transition:transform .2s,box-shadow .2s}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(212,69,107,.6)}
+.btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3);
+  padding:13px 30px;border-radius:50px;font-size:.92rem;font-weight:700;cursor:pointer;
+  text-decoration:none;transition:border-color .2s,background .2s}
+.btn-outline:hover{border-color:var(--rose);background:rgba(212,69,107,.1)}
+
+.hero-trust{display:flex;gap:28px;flex-wrap:wrap;animation:fadeUp .7s .52s ease both}
+.trust-item{display:flex;flex-direction:column}
+.trust-num{font-size:1.5rem;font-weight:800;background:var(--grad);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.trust-label{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+
+/* HERO IMAGES */
+.hero-visual{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;
+  gap:14px;padding-left:36px;animation:fadeIn 1s .3s ease both}
+.hero-img-card{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);
+  position:relative;background:var(--card)}
+.hero-img-card:first-child{margin-top:36px}
+.hero-img-card img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .5s ease}
+.hero-img-card:hover img{transform:scale(1.05)}
+.hero-img-card::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(15,26,22,.6) 0%,transparent 55%)}
+.hero-float-badge{position:absolute;bottom:12px;left:12px;z-index:2;
+  background:rgba(15,26,22,.85);backdrop-filter:blur(8px);
+  border:1px solid rgba(212,69,107,.35);padding:5px 12px;border-radius:30px;
+  font-size:.7rem;font-weight:800;color:var(--blush)}
+
+/* MARQUEE */
+.marquee-wrap{background:var(--grad);padding:13px 0;overflow:hidden;display:flex}
+.marquee-track{display:flex;gap:44px;white-space:nowrap;animation:marquee 22s linear infinite}
+.marquee-item{font-size:.82rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(255,255,255,.92)}
+.marquee-item::before{content:'✦  '}
+
+/* SECTION */
+section{padding:80px 5vw}
+.section-label{display:inline-flex;align-items:center;gap:8px;color:var(--rose);
+  font-size:.76rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.section-label::before,.section-label::after{content:'—';opacity:.5}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3vw,2.6rem);
+  font-weight:800;line-height:1.2;margin-bottom:14px}
+.section-title span{background:var(--grad);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text}
+.section-sub{color:var(--muted);font-size:.95rem;line-height:1.7;max-width:540px;margin-bottom:44px}
+
+/* CATEGORIES */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;
+  gap:16px;max-width:1200px;margin:0 auto}
+.cat-card{border-radius:20px;overflow:hidden;position:relative;cursor:pointer;
+  background:var(--card);box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.cat-card.tall{grid-row:span 2}
+.cat-card img{width:100%;height:100%;min-height:220px;object-fit:cover;display:block;
+  transition:transform .6s ease}
+.cat-card:hover img{transform:scale(1.07)}
+.cat-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(15,26,22,.85) 0%,transparent 50%);
+  display:flex;flex-direction:column;justify-content:flex-end;padding:20px;
+  transition:background .3s}
+.cat-card:hover .cat-overlay{background:linear-gradient(to top,rgba(15,26,22,.92) 0%,rgba(212,69,107,.15) 100%)}
+.cat-name{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff}
+.cat-count{font-size:.78rem;color:var(--blush);margin-top:4px;font-weight:600}
+.cat-arrow{font-size:1.1rem;color:var(--rose);margin-bottom:4px;
+  transform:translateX(-6px);transition:transform .3s}
+.cat-card:hover .cat-arrow{transform:translateX(0)}
+
+/* ARRIVALS */
+.arrivals-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px;flex-wrap:wrap;gap:16px}
+.see-all{color:var(--rose);text-decoration:none;font-size:.88rem;font-weight:700;
+  border-bottom:1px solid rgba(212,69,107,.4);padding-bottom:2px;transition:color .2s}
+.see-all:hover{color:var(--blush)}
+.arrivals-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.product-card{background:var(--card);border-radius:20px;overflow:hidden;
+  box-shadow:0 8px 30px rgba(0,0,0,.35);transition:transform .3s,box-shadow .3s}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 18px 48px rgba(0,0,0,.5)}
+.product-img{position:relative;overflow:hidden}
+.product-img img{width:100%;height:280px;object-fit:cover;display:block;transition:transform .5s}
+.product-card:hover .product-img img{transform:scale(1.06)}
+.product-badge{position:absolute;top:12px;left:12px;background:var(--grad);color:#fff;
+  font-size:.68rem;font-weight:800;padding:4px 12px;border-radius:30px;text-transform:uppercase;letter-spacing:.06em}
+.product-wish{position:absolute;top:12px;right:12px;background:rgba(15,26,22,.7);
+  border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;
+  font-size:1rem;cursor:pointer;transition:background .2s}
+.product-wish:hover{background:var(--rose)}
+.product-info{padding:16px}
+.product-name{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;margin-bottom:4px}
+.product-sub{font-size:.78rem;color:var(--muted);margin-bottom:12px;font-weight:500}
+.product-footer{display:flex;justify-content:space-between;align-items:center}
+.product-price{font-size:.82rem;font-weight:700;color:var(--rose)}
+.product-btn{background:var(--grad);color:#fff;border:none;padding:7px 16px;border-radius:30px;
+  font-size:.74rem;font-weight:700;cursor:pointer;text-decoration:none;transition:opacity .2s}
+.product-btn:hover{opacity:.85}
+
+/* KIDS SECTION */
+.kids-banner{background:linear-gradient(135deg,rgba(168,216,192,.12) 0%,rgba(212,69,107,.1) 100%);
+  border:1px solid rgba(168,216,192,.2);border-radius:28px;padding:60px 5vw;
+  display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;margin:0 5vw 60px;
+  position:relative;overflow:hidden}
+.kids-banner::before{content:'👧🏻';font-size:8rem;position:absolute;right:30%;top:-10px;
+  opacity:.07;pointer-events:none}
+.kids-text .section-label{justify-content:flex-start}
+.kids-ages{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.age-tag{background:rgba(212,69,107,.15);border:1px solid rgba(212,69,107,.3);
+  color:var(--blush);padding:6px 16px;border-radius:30px;font-size:.78rem;font-weight:700}
+.kids-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kids-img{border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.kids-img img{width:100%;height:200px;object-fit:cover;display:block;transition:transform .5s}
+.kids-img:hover img{transform:scale(1.06)}
+
+/* WHY US */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.why-features{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.why-card{background:var(--card);border-radius:18px;padding:24px;
+  border:1px solid rgba(74,140,116,.15);transition:border-color .3s,transform .3s}
+.why-card:hover{border-color:rgba(212,69,107,.4);transform:translateY(-4px)}
+.why-icon{font-size:1.8rem;margin-bottom:12px;display:block}
+.why-card h4{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;margin-bottom:8px;color:#fff}
+.why-card p{font-size:.82rem;color:var(--muted);line-height:1.6}
+.why-collage{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:12px}
+.why-img{border-radius:18px;overflow:hidden;box-shadow:0 12px 35px rgba(0,0,0,.4)}
+.why-img:first-child{grid-row:span 2}
+.why-img img{width:100%;height:100%;min-height:200px;object-fit:cover;display:block;transition:transform .5s}
+.why-img:hover img{transform:scale(1.06)}
+
+/* KOREAN STYLE SECTION */
+.korean-section{background:linear-gradient(135deg,rgba(212,69,107,.08) 0%,rgba(74,140,116,.1) 100%);
+  border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
+.korean-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:16px}
+.korean-card{background:var(--card);border-radius:20px;overflow:hidden;
+  box-shadow:0 8px 30px rgba(0,0,0,.3);position:relative}
+.korean-card img{width:100%;height:320px;object-fit:cover;display:block;transition:transform .5s}
+.korean-card:hover img{transform:scale(1.06)}
+.korean-card-info{padding:20px}
+.korean-card-title{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:#fff}
+.korean-card-sub{font-size:.8rem;color:var(--muted);margin-top:5px;font-weight:500}
+.korean-chip{display:inline-block;background:rgba(212,69,107,.18);border:1px solid rgba(212,69,107,.3);
+  color:var(--blush);padding:3px 10px;border-radius:20px;font-size:.68rem;font-weight:700;margin-top:8px;letter-spacing:.05em}
+
+/* REVIEWS */
+.reviews-head{text-align:center;margin-bottom:44px}
+.rating-big{display:flex;align-items:center;gap:24px;justify-content:center;margin-bottom:40px}
+.rating-number{font-size:4rem;font-weight:900;background:var(--grad);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.stars{font-size:1.4rem;color:var(--gold);letter-spacing:3px}
+.rating-details p{color:var(--muted);font-size:.88rem;margin-top:4px;font-weight:600}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.review-card{background:var(--card);border-radius:20px;padding:28px;
+  border:1px solid rgba(212,69,107,.1);transition:border-color .3s,transform .3s}
+.review-card:hover{border-color:rgba(212,69,107,.35);transform:translateY(-4px)}
+.review-stars{font-size:1rem;color:var(--gold);letter-spacing:2px;margin-bottom:14px}
+.review-text{font-size:.88rem;color:#d8ece6;line-height:1.75;font-style:italic;margin-bottom:20px}
+.reviewer{display:flex;align-items:center;gap:14px}
+.reviewer-avatar{width:42px;height:42px;border-radius:50%;background:var(--grad);
+  display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:800;flex-shrink:0}
+.reviewer-name{font-size:.9rem;font-weight:700}
+.reviewer-meta{font-size:.74rem;color:var(--muted);margin-top:2px;font-weight:500}
+
+/* LOCATION */
+.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.location-info h2{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:800;margin-bottom:10px}
+.location-info p{color:var(--muted);font-size:.95rem;line-height:1.7;margin-bottom:28px}
+.contact-links{display:flex;flex-direction:column;gap:14px}
+.contact-link{display:flex;align-items:center;gap:14px;padding:14px 20px;
+  background:var(--card);border-radius:14px;text-decoration:none;color:#fff;
+  border:1px solid rgba(74,140,116,.2);transition:border-color .2s,transform .2s}
+.contact-link:hover{border-color:var(--rose);transform:translateX(4px)}
+.contact-link-icon{width:40px;height:40px;border-radius:10px;background:var(--grad);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.contact-link-text{font-size:.88rem;font-weight:700}
+.contact-link-sub{font-size:.76rem;color:var(--muted);margin-top:2px;font-weight:500}
+.map-placeholder{background:var(--card);border-radius:22px;overflow:hidden;
+  box-shadow:0 20px 50px rgba(0,0,0,.4);border:1px solid rgba(74,140,116,.15)}
+.map-embed{width:100%;height:380px;border:none;border-radius:22px;filter:invert(90%) hue-rotate(160deg) saturate(.7)}
+
+/* INSTA BANNER */
+.insta-section{background:linear-gradient(135deg,rgba(212,69,107,.15) 0%,rgba(74,140,116,.15) 100%);
+  border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05);
+  text-align:center;padding:60px 5vw}
+.insta-handle{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:900;
+  background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;margin:12px 0}
+.insta-section p{color:var(--muted);font-size:.95rem;max-width:480px;margin:0 auto 28px}
+.insta-btn{display:inline-flex;align-items:center;gap:10px;background:var(--grad);
+  color:#fff;padding:14px 32px;border-radius:50px;text-decoration:none;font-weight:700;
+  font-size:.95rem;box-shadow:0 6px 24px rgba(212,69,107,.4);transition:transform .2s,box-shadow .2s}
+.insta-btn:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(212,69,107,.55)}
+
+/* FOOTER */
+footer{background:#080e0c;padding:60px 5vw 28px;border-top:1px solid rgba(255,255,255,.06)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand img{height:56px;object-fit:contain;margin-bottom:18px;
+  background:rgba(255,255,255,.05);border-radius:10px;padding:4px 8px}
+.footer-brand p{color:var(--muted);font-size:.88rem;line-height:1.7;max-width:280px;font-weight:500}
+.footer-col h5{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;
+  margin-bottom:18px;color:#fff}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:10px}
+.footer-col a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:500;
+  transition:color .2s}
+.footer-col a:hover{color:var(--rose)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:24px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.footer-bottom p{color:#4a6458;font-size:.78rem;font-weight:500}
+.footer-socials{display:flex;gap:12px}
+.social-icon{width:38px;height:38px;border-radius:10px;background:var(--card);
+  border:1px solid rgba(74,140,116,.2);display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;text-decoration:none;transition:border-color .2s,transform .2s}
+.social-icon:hover{border-color:var(--rose);transform:translateY(-2px)}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.scroll-fade{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.scroll-fade.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding-top:120px}
+  .hero-visual{padding-left:0;margin-top:36px}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .cat-card.tall{grid-row:span 1}
+  .why-grid,.location-grid,.kids-banner{grid-template-columns:1fr}
+  .kids-banner::before{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .korean-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  nav .nav-links{display:none}
+  .hero h1{font-size:2.1rem}
+  .cat-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .arrivals-grid{grid-template-columns:1fr 1fr}
+  .korean-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <img src="data:image/jpeg;base64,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" alt="Mango Tree Logo"/>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#categories">Collections</a></li>
+    <li><a href="#kids">Kids Wear</a></li>
+    <li><a href="#korean">Korean Style</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#location">Find Us</a></li>
+  </ul>
+  <a href="tel:+918807107324" class="nav-cta">📞 Call Us</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="hero-badge">✦ RS Puram, Coimbatore</div>
+    <h1>Korean Fashion<br/>for <span>Women & Kids</span></h1>
+    <p class="hero-sub">Premium branded clothing — stylish, comfortable, and curated with love. Women's wear & kids from Newborn to 14 Years, all at one address in RS Puram.</p>
+    <div class="hero-btns">
+      <a href="#categories" class="btn-primary">✨ Explore Collections</a>
+      <a href="https://www.instagram.com/premium_branded_clothes" target="_blank" class="btn-outline">📸 @premium_branded_clothes</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item"><span class="trust-num">500+</span><span class="trust-label">Styles In Store</span></div>
+      <div class="trust-item"><span class="trust-num">0–14</span><span class="trust-label">Kids Age Range</span></div>
+      <div class="trust-item"><span class="trust-num">100%</span><span class="trust-label">Branded Clothing</span></div>
+      <div class="trust-item"><span class="trust-num">🇰🇷</span><span class="trust-label">Korean Fashion</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-img-card">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&h=520&fit=crop&auto=format" alt="Women fashion Mango Tree Coimbatore"/>
+      <div class="hero-float-badge">🔥 Women's Wear</div>
+    </div>
+    <div class="hero-img-card">
+      <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=500&h=520&fit=crop&auto=format" alt="Kids clothing RS Puram"/>
+      <div class="hero-float-badge">🌸 Kids Collection</div>
+    </div>
+    <div class="hero-img-card">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&h=520&fit=crop&auto=format" alt="Korean fashion Coimbatore"/>
+      <div class="hero-float-badge">✨ Korean Style</div>
+    </div>
+    <div class="hero-img-card">
+      <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=500&h=520&fit=crop&auto=format" alt="New arrivals Mango Tree"/>
+      <div class="hero-float-badge">💕 New Arrivals</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Korean Fashion</span><span class="marquee-item">Women's Wear</span>
+    <span class="marquee-item">Kids Clothing</span><span class="marquee-item">Newborn to 14 Years</span>
+    <span class="marquee-item">Premium Brands</span><span class="marquee-item">Stylish</span>
+    <span class="marquee-item">Comfortable</span><span class="marquee-item">RS Puram</span>
+    <span class="marquee-item">Coimbatore Fashion</span><span class="marquee-item">Mango Tree</span>
+    <span class="marquee-item">Korean Fashion</span><span class="marquee-item">Women's Wear</span>
+    <span class="marquee-item">Kids Clothing</span><span class="marquee-item">Newborn to 14 Years</span>
+    <span class="marquee-item">Premium Brands</span><span class="marquee-item">Stylish</span>
+    <span class="marquee-item">Comfortable</span><span class="marquee-item">RS Puram</span>
+    <span class="marquee-item">Coimbatore Fashion</span><span class="marquee-item">Mango Tree</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div style="text-align:center">
+    <div class="section-label">Shop by Category</div>
+    <h2 class="section-title">Our <span>Collections</span></h2>
+    <p class="section-sub" style="margin:0 auto 44px">From chic Korean women's wear to adorable kids' fashion — browse our premium curated collections.</p>
+  </div>
+  <div class="cat-grid">
+    <div class="cat-card tall scroll-fade">
+      <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&h=920&fit=crop&auto=format" alt="Women's fashion Coimbatore"/>
+      <div class="cat-overlay"><div class="cat-arrow">→</div><div class="cat-name">Women's Wear</div><div class="cat-count">Korean Style · Trendy</div></div>
+    </div>
+    <div class="cat-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=500&h=440&fit=crop&auto=format" alt="Baby newborn clothing Coimbatore"/>
+      <div class="cat-overlay"><div class="cat-arrow">→</div><div class="cat-name">Newborn & Baby</div><div class="cat-count">0–2 Years · Soft & Comfy</div></div>
+    </div>
+    <div class="cat-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=500&h=440&fit=crop&auto=format" alt="Girls fashion RS Puram"/>
+      <div class="cat-overlay"><div class="cat-arrow">→</div><div class="cat-name">Girls Collection</div><div class="cat-count">2–14 Years · Stylish Picks</div></div>
+    </div>
+    <div class="cat-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1519238359922-989348752efb?w=500&h=440&fit=crop&auto=format" alt="Boys wear Coimbatore"/>
+      <div class="cat-overlay"><div class="cat-arrow">→</div><div class="cat-name">Boys Collection</div><div class="cat-count">2–14 Years · Cool Styles</div></div>
+    </div>
+    <div class="cat-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=440&fit=crop&auto=format" alt="Dresses women"/>
+      <div class="cat-overlay"><div class="cat-arrow">→</div><div class="cat-name">Dresses</div><div class="cat-count">Casual · Party · Everyday</div></div>
+    </div>
+    <div class="cat-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=500&h=440&fit=crop&auto=format" alt="Tops and sets women"/>
+      <div class="cat-overlay"><div class="cat-arrow">→</div><div class="cat-name">Tops & Co-ords</div><div class="cat-count">Korean Style Sets</div></div>
+    </div>
+    <div class="cat-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500&h=440&fit=crop&auto=format" alt="Kids party wear"/>
+      <div class="cat-overlay"><div class="cat-arrow">→</div><div class="cat-name">Party & Occasion</div><div class="cat-count">Special Event Looks</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section id="arrivals">
+  <div class="arrivals-head">
+    <div>
+      <div class="section-label">Fresh Stock</div>
+      <h2 class="section-title">New <span>Arrivals</span></h2>
+    </div>
+    <a href="https://www.instagram.com/premium_branded_clothes" target="_blank" class="see-all">View All on Instagram →</a>
+  </div>
+  <div class="arrivals-grid">
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=540&fit=crop&auto=format" alt="Korean dress women Coimbatore"/>
+        <span class="product-badge">New</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Korean Midi Dress</div>
+        <div class="product-sub">Flowy · Pastel tones · Women</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20the%20Korean%20Midi%20Dress" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=500&h=540&fit=crop&auto=format" alt="Baby romper set Coimbatore"/>
+        <span class="product-badge">Trending</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Baby Romper Set</div>
+        <div class="product-sub">Newborn – 1 Yr · Soft Cotton</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20the%20Baby%20Romper%20Set" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&h=540&fit=crop&auto=format" alt="Co-ord set women"/>
+        <span class="product-badge">Hot 🔥</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Korean Co-ord Set</div>
+        <div class="product-sub">Two-piece · Casual Chic</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20the%20Korean%20Co-ord%20Set" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=500&h=540&fit=crop&auto=format" alt="Girls party frock Coimbatore"/>
+        <span class="product-badge">Party 🎀</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Girls Party Frock</div>
+        <div class="product-sub">4–10 Yrs · Princess Style</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20Girls%20Party%20Frock" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&h=540&fit=crop&auto=format" alt="Women's top Korean fashion"/>
+        <span class="product-badge">New</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Linen Crop Top</div>
+        <div class="product-sub">Breathable · Everyday Wear</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20the%20Linen%20Crop%20Top" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1519238359922-989348752efb?w=500&h=540&fit=crop&auto=format" alt="Boys casual set Coimbatore"/>
+        <span class="product-badge">Bestseller</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Boys Casual Set</div>
+        <div class="product-sub">6–12 Yrs · Trendy Comfort</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20Boys%20Casual%20Set" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500&h=540&fit=crop&auto=format" alt="Kids occasion wear"/>
+        <span class="product-badge">Occasion</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Kids Occasion Wear</div>
+        <div class="product-sub">Festival · Birthday · Events</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20Kids%20Occasion%20Wear" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="product-card scroll-fade">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=540&fit=crop&auto=format" alt="Summer dress women"/>
+        <span class="product-badge">Summer ☀️</span><div class="product-wish">♡</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Summer Maxi Dress</div>
+        <div class="product-sub">Flowy · Light Fabric · Women</div>
+        <div class="product-footer"><span class="product-price">Enquire In-Store</span>
+          <a href="https://wa.me/918807107324?text=Hi!%20I'm%20interested%20in%20the%20Summer%20Maxi%20Dress" target="_blank" class="product-btn">WhatsApp</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KIDS SECTION -->
+<section id="kids">
+  <div class="kids-banner scroll-fade">
+    <div class="kids-text">
+      <div class="section-label">Little Ones</div>
+      <h2 class="section-title">Adorable Styles for <span>Every Kid</span></h2>
+      <p class="section-sub" style="margin-bottom:0">From the tiniest newborns to teens — we stock premium branded clothing that's gentle, durable, and wonderfully stylish. Because kids deserve the best too.</p>
+      <div class="kids-ages">
+        <span class="age-tag">👶 Newborn</span>
+        <span class="age-tag">🍼 0–2 Years</span>
+        <span class="age-tag">👧 3–7 Years</span>
+        <span class="age-tag">🎒 8–14 Years</span>
+        <span class="age-tag">🎀 Girls</span>
+        <span class="age-tag">👦 Boys</span>
+      </div>
+    </div>
+    <div class="kids-imgs">
+      <div class="kids-img"><img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&h=400&fit=crop&auto=format" alt="Newborn clothing Coimbatore"/></div>
+      <div class="kids-img"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=400&h=400&fit=crop&auto=format" alt="Girls wear RS Puram"/></div>
+      <div class="kids-img"><img src="https://images.unsplash.com/photo-1519238359922-989348752efb?w=400&h=400&fit=crop&auto=format" alt="Boys clothing Coimbatore"/></div>
+      <div class="kids-img"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=400&fit=crop&auto=format" alt="Kids party wear Coimbatore"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- KOREAN STYLE -->
+<section id="korean" class="korean-section">
+  <div style="text-align:center">
+    <div class="section-label">Korean Aesthetic</div>
+    <h2 class="section-title">Why We Love <span>Korean Fashion</span></h2>
+    <p class="section-sub" style="margin:0 auto 44px">Korean fashion is defined by its clean silhouettes, soft palettes, and effortless chicness — style that speaks without trying too hard.</p>
+  </div>
+  <div class="korean-grid">
+    <div class="korean-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=320&fit=crop&auto=format" alt="Korean minimalist fashion"/>
+      <div class="korean-card-info">
+        <div class="korean-card-title">Minimalist Elegance</div>
+        <div class="korean-card-sub">Clean lines · Neutral tones · Effortlessly chic</div>
+        <span class="korean-chip">✦ Korean Style</span>
+      </div>
+    </div>
+    <div class="korean-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&h=320&fit=crop&auto=format" alt="Everyday comfort Korean wear"/>
+      <div class="korean-card-info">
+        <div class="korean-card-title">Everyday Comfort</div>
+        <div class="korean-card-sub">Breathable fabrics · All-day wear · Modern comfort</div>
+        <span class="korean-chip">✦ Comfort First</span>
+      </div>
+    </div>
+    <div class="korean-card scroll-fade">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&h=320&fit=crop&auto=format" alt="Trendy co-ord sets Korean"/>
+      <div class="korean-card-info">
+        <div class="korean-card-title">Trendy Co-ords</div>
+        <div class="korean-card-sub">Mix-and-match sets · Bold coordinates · Street style</div>
+        <span class="korean-chip">✦ Street Chic</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="why-grid">
+    <div>
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">Fashion That <span>Fits Your Life</span></h2>
+      <p class="section-sub">We hand-pick every piece so you and your little ones always look your best — premium quality, Korean-inspired style, right in RS Puram.</p>
+      <div class="why-features">
+        <div class="why-card scroll-fade"><span class="why-icon">🇰🇷</span><h4>Korean-Inspired</h4><p>Curated Korean fashion trends — stylish, minimal, and effortlessly wearable every day.</p></div>
+        <div class="why-card scroll-fade"><span class="why-icon">👶</span><h4>Kids Specialists</h4><p>Newborn to 14 years — the widest range of premium, age-appropriate children's wear in Coimbatore.</p></div>
+        <div class="why-card scroll-fade"><span class="why-icon">💎</span><h4>Premium Brands</h4><p>Only branded, quality-certified clothing — comfortable fabrics, lasting colour, and fine finishing.</p></div>
+        <div class="why-card scroll-fade"><span class="why-icon">📍</span><h4>RS Puram, CBE</h4><p>Conveniently located in RS Puram — easy to reach, easy to park, easy to shop.</p></div>
+      </div>
+    </div>
+    <div class="why-collage">
+      <div class="why-img scroll-fade"><img src="https://images.unsplash.com/photo-1537832816519-689ad163239b?w=700&h=520&fit=crop&auto=format" alt="Mango Tree store Coimbatore"/></div>
+      <div class="why-img scroll-fade"><img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=400&h=260&fit=crop&auto=format" alt="Kids boutique RS Puram"/></div>
+      <div class="why-img scroll-fade"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400&h=260&fit=crop&auto=format" alt="Women's boutique Coimbatore"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="reviews-head">
+    <div class="section-label">Customer Love</div>
+    <h2 class="section-title">What Our <span>Customers Say</span></h2>
+    <p class="section-sub">Families and fashionistas from across Coimbatore trust Mango Tree for their best-dressed moments.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card scroll-fade">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"The best kids clothing store in Coimbatore! Found the most adorable Korean-style dresses for my daughter. The quality is amazing and the staff were so helpful. We'll be back!"</p>
+      <div class="reviewer"><div class="reviewer-avatar">P</div><div><div class="reviewer-name">Preethi K.</div><div class="reviewer-meta">RS Puram, Coimbatore</div></div></div>
+    </div>
+    <div class="review-card scroll-fade">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Stumbled into Mango Tree while shopping in RS Puram and I'm so glad I did. Their Korean fashion collection for women is exactly what I've been looking for — stylish yet so comfortable."</p>
+      <div class="reviewer"><div class="reviewer-avatar">A</div><div><div class="reviewer-name">Anitha S.</div><div class="reviewer-meta">Saibaba Colony, Coimbatore</div></div></div>
+    </div>
+    <div class="review-card scroll-fade">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Bought newborn outfits and they were so soft and well-made. The range from newborn to 14 years is fantastic. The prices are great for branded clothing. Highly recommend!"</p>
+      <div class="reviewer"><div class="reviewer-avatar">D</div><div><div class="reviewer-name">Deepika R.</div><div class="reviewer-meta">Peelamedu, Coimbatore</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM SECTION -->
+<section class="insta-section">
+  <div class="section-label" style="justify-content:center">Follow Us</div>
+  <div class="insta-handle">@premium_branded_clothes</div>
+  <p>See our latest arrivals and style inspiration on Instagram — new collections posted regularly!</p>
+  <a href="https://www.instagram.com/premium_branded_clothes" target="_blank" class="insta-btn">
+    <span>📸</span> Follow on Instagram
+  </a>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="location-grid">
+    <div class="location-info">
+      <div class="section-label">Visit Us</div>
+      <h2 class="section-title" style="margin-bottom:10px">Find <span>Mango Tree</span></h2>
+      <p>We're located in the heart of RS Puram, Coimbatore — come visit us to browse our full collection of women's wear and kids clothing in person.</p>
+      <div class="contact-links">
+        <a href="tel:+918807107324" class="contact-link">
+          <div class="contact-link-icon">📞</div>
+          <div><div class="contact-link-text">8807107324</div><div class="contact-link-sub">Tap to call now</div></div>
+        </a>
+        <a href="https://wa.me/918807107324?text=Hi%20Mango%20Tree!%20I'd%20like%20to%20know%20more%20about%20your%20collection." target="_blank" class="contact-link">
+          <div class="contact-link-icon">💬</div>
+          <div><div class="contact-link-text">WhatsApp Us</div><div class="contact-link-sub">Quick enquiries on WhatsApp</div></div>
+        </a>
+        <a href="https://www.instagram.com/premium_branded_clothes" target="_blank" class="contact-link">
+          <div class="contact-link-icon">📸</div>
+          <div><div class="contact-link-text">@premium_branded_clothes</div><div class="contact-link-sub">Instagram · New arrivals daily</div></div>
+        </a>
+        <a href="https://maps.google.com/?q=RS+Puram,+Coimbatore" target="_blank" class="contact-link">
+          <div class="contact-link-icon">📍</div>
+          <div><div class="contact-link-text">RS Puram, Coimbatore</div><div class="contact-link-sub">Get Directions →</div></div>
+        </a>
+      </div>
+    </div>
+    <div class="map-placeholder">
+      <iframe class="map-embed" src="https://maps.google.com/maps?q=RS+Puram+Coimbatore&output=embed&hl=en" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="data:image/jpeg;base64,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" alt="Mango Tree Logo"/>
+      <p>Premium branded fashion clothing for Women & Kids. Korean style, comfort & elegance — at RS Puram, Coimbatore.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Collections</h5>
+      <ul>
+        <li><a href="#categories">Women's Wear</a></li>
+        <li><a href="#categories">Korean Fashion</a></li>
+        <li><a href="#kids">Newborn Clothing</a></li>
+        <li><a href="#kids">Girls' Wear (2–14 Yrs)</a></li>
+        <li><a href="#kids">Boys' Wear (2–14 Yrs)</a></li>
+        <li><a href="#categories">Party & Occasion</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Visit Us</h5>
+      <ul>
+        <li><a href="tel:+918807107324">📞 8807107324</a></li>
+        <li><a href="https://wa.me/918807107324" target="_blank">💬 WhatsApp Us</a></li>
+        <li><a href="https://www.instagram.com/premium_branded_clothes" target="_blank">📸 @premium_branded_clothes</a></li>
+        <li><a href="https://maps.google.com/?q=RS+Puram,+Coimbatore" target="_blank">📍 RS Puram, Coimbatore</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Mango Tree · Premium Fashion Clothing · RS Puram, Coimbatore · Korean Fashion for Women & Kids</p>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/premium_branded_clothes" target="_blank" class="social-icon">📸</a>
+      <a href="https://wa.me/918807107324" target="_blank" class="social-icon">💬</a>
+      <a href="tel:+918807107324" class="social-icon">📞</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible')}});
+},{threshold:0.1});
+document.querySelectorAll('.scroll-fade').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
